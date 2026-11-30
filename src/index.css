@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #08080a;
+  --color-panel: #131316;
+  --color-panel-soft: #1a1a1f;
+  --color-line: #2a2a31;
+  --color-accent: #f97316;
+  --color-accent-soft: #fdba74;
+  --font-sans: "Cairo", "Segoe UI", Tahoma, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-ink font-sans text-stone-100 antialiased;
+  }
+
+  ::selection {
+    @apply bg-accent text-ink;
+  }
+}
